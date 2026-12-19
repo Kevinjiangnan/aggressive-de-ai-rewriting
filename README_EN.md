@@ -18,7 +18,7 @@ Many "humanize / de-AI" prompts break statistical detectors by injecting casual 
 - **Natural Disyllabic Rhythm (双音节化)**: Generated Chinese prose often slips into clipped monosyllabic verbs/adjectives or telegraphic fragments (`太短`, `紧`, `换`, `变差`) that disrupt formal cadence. The skill expands them naturally into standard disyllabic formal equivalents while forbidding awkward coined compounds or edits to domain terms and standard abbreviations.
 - **Breaks Three-Point Templates & Uniform Sentence Length**: Eliminates `首先/其次/最后`, `一是/二是/三是`, and three-item semicolon lists, restructuring content along existing logical dimensions into varied compound sentences while reserving shorter sentences for concrete facts, clear pivots, or open questions.
 - **Prevents New Fingerprints**: Avoids batch-adding bureaucratic frames (`予以`, `开展`, `实施`), strips stock AI clichés (`赋能`, `抓手`, `值得注意的是`), caps identical explicit conjunctions at 2 per paragraph, and limits em-dashes to at most 1 per 1,000 characters.
-- **Non-Body & Document Safety**: Protects figure/table captions, signatures, dates, headers/footers, embedded math equations, and `.docx` image-anchor paragraphs (`w:drawing`, `w:pict`, `m:oMath`, etc.) from accidental overwriting.
+- **Plain-Text-First Gate & Document Safety**: All drafting and iterative revision rounds default to **pure plain text in chat** (even when the source came from a `.docx`). Word (`.docx`) creation or write-back is unlocked **only after the user confirms the final text and requests delivery, or explicitly commands updating Word**. Once authorized, XML safety checks protect captions, signatures, dates, headers/footers, embedded equations, and image-anchor paragraphs (`w:drawing`, `w:pict`, `m:oMath`, etc.).
 
 ---
 
