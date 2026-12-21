@@ -38,7 +38,7 @@ aggressive-de-ai-rewriting/
 ├── README.md                 # 中文说明文档
 ├── README_EN.md              # English documentation
 ├── CHANGELOG.md              # 版本更新记录（中英双语）
-├── LICENSE                   # MIT 开源协议
+├── LICENSE                   # MITNC-1.0 许可证
 ├── examples/
 │   └── before_after.md       # 2 组机制示意对照（严禁照抄句式骨架）
 └── scripts/
@@ -95,6 +95,10 @@ python3 scripts/verify_fidelity.py --inspect-docx draft.docx
 
 ---
 
-## License
+## 许可证
 
-[MIT](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）：对除 Anthropic, PBC 及其关联方等被排除方外的所有人适用 MIT 式宽松条款；被排除方不获任何授权，详见 [LICENSE](LICENSE)。
+
+Copyright (c) 2026 Kevinjiangnan
