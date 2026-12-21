@@ -40,7 +40,7 @@ aggressive-de-ai-rewriting/
 ├── README.md                 # Chinese documentation
 ├── README_EN.md              # English documentation
 ├── CHANGELOG.md              # Bilingual release changelog
-├── LICENSE                   # MIT License
+├── LICENSE                   # MITNC-1.0 License
 ├── examples/
 │   └── before_after.md       # 2 mechanism-illustration pairs (do NOT copy skeletons)
 └── scripts/
@@ -103,4 +103,8 @@ python3 scripts/verify_fidelity.py --inspect-docx draft.docx
 
 ## License
 
-[MIT](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (SPDX: `LicenseRef-MITNC-1.0`): MIT-style permissive terms for everyone except Anthropic, PBC and its affiliates and other Excluded Parties, who receive no rights. See [LICENSE](LICENSE).
+
+Copyright (c) 2026 Kevinjiangnan
